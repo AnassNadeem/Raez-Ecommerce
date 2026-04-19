@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "MainLauncher",
+            "request": "launch",
+            "mainClass": "com.raez.finance.MainLauncher",
+            "projectName": ""
+        },
+        {
+            "type": "java",
+            "name": "RAEZ Finance (MainLauncher)",
+            "request": "launch",
+            "mainClass": "com.raez.finance.MainLauncher",
+            "projectName": "finance-reporting-app",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

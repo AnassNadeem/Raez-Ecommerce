@@ -1,0 +1,4 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.jdt.ls.java.import.maven.enabled": true
+}
